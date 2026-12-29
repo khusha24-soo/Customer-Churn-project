@@ -153,13 +153,13 @@ from exploratory data analysis.
 ### Step 1: Clone the Repository
  
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/MY_USERNAME/MY_REPOSITORY.git
 ```
  
 ### Step 2: Navigate to the Project Directory
  
 ```bash
-cd YOUR_REPOSITORY
+cd MY_REPOSITORY
 ```
  
 ### Step 3: Install Required Libraries
